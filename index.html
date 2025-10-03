@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makerspace - Dumper Lifting Mechanisms</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'makerspace-blue': '#1e40af',
+                        'makerspace-light': '#3b82f6',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-makerspace-blue to-makerspace-light text-white py-8 shadow-lg">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl md:text-5xl font-bold text-center mb-2">Makerspace</h1>
+            <p class="text-xl text-center opacity-90">Dumper Lifting Mechanism Analysis</p>
+        </div>
+    </header>
+
+    <!-- Introduction -->
+    <section class="container mx-auto px-6 py-8">
+        <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Design Options and Comparative Study</h2>
+            <p class="text-gray-600 leading-relaxed">
+                This comprehensive analysis explores five different dumper lifting mechanisms, comparing their design principles, 
+                components, advantages, and limitations to help engineers make informed decisions for their specific applications.
+            </p>
+        </div>
+    </section>
+
+    <!-- Mechanisms Grid -->
+    <section class="container mx-auto px-6 pb-12">
+        <div class="grid gap-8 md:grid-cols-1 lg:grid-cols-2 xl:grid-cols-1">
+            
+            <!-- Mechanism 1: Servo-based Linear Actuator -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-gray-50 flex items-center justify-center">
+                        <img src="assets/Screenshot 2025-10-03 140320.png" alt="Servo-based Linear Actuator" class="w-full h-80 md:h-96 object-contain p-4">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-makerspace-blue text-white px-3 py-1 rounded-full text-sm font-semibold mr-3">1</span>
+                            <h3 class="text-2xl font-bold text-gray-800">Servo-based Linear Actuator</h3>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-700 mb-2">Working Principle</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Utilizes an electric linear actuator or high-torque servo motor that rotates an arm directly connected to the dumper bed, providing precise angular control for tilting operations.
+                            </p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h4 class="font-semibold text-green-600 mb-2">Pros</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• High Precision</li>
+                                    <li>• Smooth Operation</li>
+                                    <li>• Variable Speed</li>
+                                    <li>• Holding Power</li>
+                                    <li>• Compact Design</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-red-600 mb-2">Cons</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Higher Cost</li>
+                                    <li>• Complex Control</li>
+                                    <li>• Power Consumption</li>
+                                    <li>• Limited Torque</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded">
+                            <h4 class="font-semibold text-gray-700 mb-1">Motor Requirements</h4>
+                            <p class="text-sm text-gray-600">Torque: 30-60 N⋅m | Speed: 50-100 RPM | Power: 100-300W</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mechanism 2: Rotational Servo Linkage -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-gray-50 flex items-center justify-center">
+                        <img src="assets/Screenshot 2025-10-03 140327.png" alt="Rotational Servo Linkage" class="w-full h-80 md:h-96 object-contain p-4">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-makerspace-blue text-white px-3 py-1 rounded-full text-sm font-semibold mr-3">2</span>
+                            <h3 class="text-2xl font-bold text-gray-800">Rotational Servo Linkage</h3>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-700 mb-2">Working Principle</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                A servo motor rotates an arm positioned under the dumper bed. As the servo arm rotates, it pushes against the underside of the bed, creating a tilting motion through mechanical advantage.
+                            </p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h4 class="font-semibold text-green-600 mb-2">Pros</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Simple Mechanism</li>
+                                    <li>• Good Control</li>
+                                    <li>• Moderate Cost</li>
+                                    <li>• Reliable</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-red-600 mb-2">Cons</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Limited Lifting Angle</li>
+                                    <li>• Mechanical Stress</li>
+                                    <li>• Positioning Dependency</li>
+                                    <li>• Torque Limitations</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded">
+                            <h4 class="font-semibold text-gray-700 mb-1">Motor Requirements</h4>
+                            <p class="text-sm text-gray-600">Torque: 20-40 N⋅m | Speed: 60-120 RPM | Power: 50-150W</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mechanism 3: Winch-Driven Slider Mechanism -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-gray-50 flex items-center justify-center">
+                        <img src="assets/Screenshot 2025-10-03 140335.png" alt="Winch-Driven Slider Mechanism" class="w-full h-80 md:h-96 object-contain p-4">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-makerspace-blue text-white px-3 py-1 rounded-full text-sm font-semibold mr-3">3</span>
+                            <h3 class="text-2xl font-bold text-gray-800">Winch-Driven Slider Mechanism</h3>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-700 mb-2">Working Principle</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                A motor drives a drum/spool that winds a cable or thread. As the drum rotates, it pulls the cable, moving the slider linearly to lift the dumper bed.
+                            </p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h4 class="font-semibold text-green-600 mb-2">Pros</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• High Mechanical Advantage</li>
+                                    <li>• Smooth Operation</li>
+                                    <li>• Flexible Mounting</li>
+                                    <li>• Cost Effective</li>
+                                    <li>• Reliable</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-red-600 mb-2">Cons</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Cable Management</li>
+                                    <li>• Backlash</li>
+                                    <li>• Maintenance</li>
+                                    <li>• Speed Limitation</li>
+                                    <li>• Complex Assembly</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded">
+                            <h4 class="font-semibold text-gray-700 mb-1">Motor Requirements</h4>
+                            <p class="text-sm text-gray-600">Torque: 15-30 N⋅m | Speed: 100-200 RPM | Power: 50-200W</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mechanism 4: Rack and Pinion Mechanism -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-gray-50 flex items-center justify-center">
+                        <img src="assets/Screenshot 2025-10-03 140355.png" alt="Rack and Pinion Mechanism" class="w-full h-80 md:h-96 object-contain p-4">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-makerspace-blue text-white px-3 py-1 rounded-full text-sm font-semibold mr-3">4</span>
+                            <h3 class="text-2xl font-bold text-gray-800">Rack and Pinion Mechanism</h3>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-700 mb-2">Working Principle</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                A rotating pinion gear drives a linear rack (gear rail) attached to the dumper bed. As the motor turns the pinion, it pushes or pulls the rack, resulting in linear motion that lifts the dumper bed.
+                            </p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h4 class="font-semibold text-green-600 mb-2">Pros</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• High Precision</li>
+                                    <li>• High Force Capability</li>
+                                    <li>• Direct Control</li>
+                                    <li>• Durable</li>
+                                    <li>• Bi-directional</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-red-600 mb-2">Cons</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Higher Cost</li>
+                                    <li>• Lubrication Required</li>
+                                    <li>• Noise</li>
+                                    <li>• Alignment Critical</li>
+                                    <li>• Space Requirements</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded">
+                            <h4 class="font-semibold text-gray-700 mb-1">Motor Requirements</h4>
+                            <p class="text-sm text-gray-600">Torque: 25-50 N⋅m | Speed: 50-150 RPM | Power: 100-250W</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mechanism 5: Lead Screw Mechanism -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-gray-50 flex items-center justify-center">
+                        <img src="assets/Screenshot 2025-10-03 140405.png" alt="Lead Screw Mechanism" class="w-full h-80 md:h-96 object-contain p-4">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-makerspace-blue text-white px-3 py-1 rounded-full text-sm font-semibold mr-3">5</span>
+                            <h3 class="text-2xl font-bold text-gray-800">Lead Screw Mechanism</h3>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-700 mb-2">Working Principle</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                A DC motor rotates a threaded lead screw, which moves a nut or slider linearly along the screw threads. The linear motion of the nut/slider is transferred to the dumper bed through mechanical linkages.
+                            </p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h4 class="font-semibold text-green-600 mb-2">Pros</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• High Precision</li>
+                                    <li>• Self-Locking</li>
+                                    <li>• High Force</li>
+                                    <li>• Compact</li>
+                                    <li>• Cost Effective</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-red-600 mb-2">Cons</h4>
+                                <ul class="text-sm text-gray-600 space-y-1">
+                                    <li>• Low Efficiency</li>
+                                    <li>• Slow Speed</li>
+                                    <li>• Wear</li>
+                                    <li>• Backlash</li>
+                                    <li>• Critical Speed Limitation</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-3 rounded">
+                            <h4 class="font-semibold text-gray-700 mb-1">Motor Requirements</h4>
+                            <p class="text-sm text-gray-600">Torque: 10-25 N⋅m | Speed: 100-300 RPM | Power: 25-100W</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparative Analysis -->
+    <section class="bg-gray-100 py-12">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Comparative Analysis</h2>
+            
+            <!-- Comparison Table -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-8">
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-makerspace-blue text-white">
+                            <tr>
+                                <th class="px-4 py-3 text-left">Mechanism</th>
+                                <th class="px-4 py-3 text-center">Complexity</th>
+                                <th class="px-4 py-3 text-center">Cost</th>
+                                <th class="px-4 py-3 text-center">Precision</th>
+                                <th class="px-4 py-3 text-center">Speed</th>
+                                <th class="px-4 py-3 text-center">Force</th>
+                                <th class="px-4 py-3 text-center">Maintenance</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-4 py-3 font-medium">Servo Linear</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">High</td>
+                                <td class="px-4 py-3 text-center">Excellent</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-4 py-3 font-medium">Servo Linkage</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">Good</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-4 py-3 font-medium">Winch System</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                                <td class="px-4 py-3 text-center">Fair</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                                <td class="px-4 py-3 text-center">High</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-4 py-3 font-medium">Rack & Pinion</td>
+                                <td class="px-4 py-3 text-center">High</td>
+                                <td class="px-4 py-3 text-center">High</td>
+                                <td class="px-4 py-3 text-center">Excellent</td>
+                                <td class="px-4 py-3 text-center">High</td>
+                                <td class="px-4 py-3 text-center">High</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-4 py-3 font-medium">Lead Screw</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">Medium</td>
+                                <td class="px-4 py-3 text-center">Excellent</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                                <td class="px-4 py-3 text-center">High</td>
+                                <td class="px-4 py-3 text-center">Low</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Recommendations -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg text-makerspace-blue mb-3">High Precision Applications</h3>
+                    <p class="text-gray-600 text-sm">Choose Rack and Pinion or Lead Screw mechanisms for their excellent positioning accuracy.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg text-makerspace-blue mb-3">Cost-Sensitive Projects</h3>
+                    <p class="text-gray-600 text-sm">Winch-Driven Slider offers the best balance of performance and affordability.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg text-makerspace-blue mb-3">Rapid Operation</h3>
+                    <p class="text-gray-600 text-sm">Servo Linear Actuator or Rack and Pinion provide the fastest response times.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg text-makerspace-blue mb-3">Heavy Loads</h3>
+                    <p class="text-gray-600 text-sm">Lead Screw or Winch System can handle the highest force requirements.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-lg text-makerspace-blue mb-3">Simplicity</h3>
+                    <p class="text-gray-600 text-sm">Servo Linkage offers the simplest implementation with reasonable performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-xl font-bold mb-2">Makerspace</h3>
+            <p class="text-gray-400">Engineering Innovation and Design Analysis</p>
+        </div>
+    </footer>
+</body>
+</html>
